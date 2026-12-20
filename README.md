@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Sadid</h1>
-  <p>Full-stack dev · Apps that survive holidays ☕</p>
+  <p>Typed contracts, stateful backends, and production infra—from UI to deploy.</p>
   <p>
     <a href="https://sadidx.me">Portfolio</a> ·
     <a href="https://www.linkedin.com/in/mr-sadid/">LinkedIn</a> ·
@@ -12,23 +12,17 @@
 
 ## About
 
-Full-stack web developer building end-to-end applications, APIs, and maintainable data layers. Most of my day-to-day work happens in a Linux terminal—focused on clear boundaries, predictable deploys, and software that holds up under real traffic.
+Full-stack engineer focused on end-to-end web systems, real-time APIs, payments, and access control. I spend most of my time wiring type-safe frontends to resilient backends, managing databases and caches, and shipping through Linux + Docker + CI/CD pipelines.
 
 ## Skills
 
-| Area | Tools | Notes |
+| Area | Stack | Focus |
 | :--- | :--- | :--- |
-| **Frontend** | TypeScript, JavaScript, React, Next.js, Redux | SSR/CSR apps, state & UI architecture |
-| **Backend & APIs** | Node.js, REST & auth flows | Service boundaries, validation, error handling |
-| **Databases & ORM** | PostgreSQL, Prisma, MongoDB | Schema design, indexing, migrations |
-| **Infra & OS** | Docker, Linux, Git | Containerized builds, CLI workflows |
-| **Exploring** | AWS, Python | Cloud primitives, automation scripts |
+| **Frontend** | TypeScript, JavaScript, React, Next.js, Tailwind CSS, TanStack Query, Zustand, Zod | Server/client state, schema validation, responsive UIs |
+| **Backend & APIs** | Node.js, NestJS, Express.js, oRPC, Socket.io, Stripe, OAuth 2.0, RBAC | Auth, permissions, billing webhooks, real-time events |
+| **Databases & Caching** | PostgreSQL, MongoDB, Redis, Prisma, Drizzle ORM, Supabase | Relational/document modeling, caching, migrations |
+| **Cloud & Infrastructure** | AWS, DigitalOcean, Cloudflare, Docker, Linux, CI/CD | Containerized deploys, edge routing, automated pipelines |
 
-## Selected Work
-
-* **[Project Name 1]** — *Short one-line summary of the problem solved and stack.*
-* **[Project Name 2]** — *Short one-line summary of the architecture or impact.*
-* **[Project Name 3]** — *Short one-line summary (replace placeholders with pinned repos).*
 
 ## Links
 
